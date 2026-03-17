@@ -1,31 +1,4 @@
- 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Team Information</title>
-    <style>
-        body {
-            background-color: #0b1220;
-            color: white;
-            font-family: Arial, sans-serif;
-        }
-        h1 {
-            text-align: center;
-        }
-        table {
-            width: 80%;
-            margin: auto;
-            border-collapse: collapse;
-        }
-        th, td {
-            border: 1px solid #444;
-            padding: 10px;
-            text-align: center;
-        }
-        th {
-            background-color: #111827;
-        }
-    </style>
+
 </head>
 <body>
 
