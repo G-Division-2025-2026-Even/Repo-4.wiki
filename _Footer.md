@@ -1,3 +1,14 @@
+## 6.1 2D Sketches of all parts 
+ 
+## 6.2 3D Modeling
+
+
+
+## 6.3 Circuit Diagram 
+
+## 6.4 Flow chart 
+
+## 6.5 Bill of Materials
 
 | Sl. No. | Part Name / Drawing | Name of the Material | Specification | Qty | Fabrication Process if Needed | Use |
 |--------|----------------------|----------------------|--------------|-----|------------------------------|-----|
