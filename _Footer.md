@@ -1,20 +1,5 @@
 ## 6.1 2D Sketches of all parts 
-| Sl. No. | Part Name | Image | Specification | Qty | Use |
-|--------|-----------|-------|--------------|-----|-----|
-| 1 | Solar Panel | ![Solar Panel](your-image-link) | 12V, 20–50W | 1 | Generates power |
-| 2 | DC Fan | ![DC Fan](your-image-link) | 12V | 1 | Air circulation |
-| 3 | Temperature Controller | ![Temp Controller](your-image-link) | Digital | 1 | Controls heat |
-| 4 | Temperature Sensor Probe | ![Sensor](your-image-link) | Waterproof | 1 | Measures temperature |
-| 5 | 18650 Battery | ![Battery](your-image-link) | 3.7V | 1 | Power backup |
-| 6 | TP4056 Charging Module | ![Charging Module](your-image-link) | USB Charging | 1 | Battery charging |
-| 7 | Relay Module | ![Relay](your-image-link) | 5V/12V | 1 | Auto switching |
-| 8 | ON/OFF Switch | ![Switch](your-image-link) | Rocker Switch | 1 | Power control |
-| 9 | Wire Mesh Tray | ![Tray](your-image-link) | Metal Mesh | 1 | Crop holding tray |
-| 10 | Glass Sheet | ![Glass](your-image-link) | Transparent | 1 | Heat trapping |
-| 11 | Black Absorbing Sheet | ![Sheet](your-image-link) | Matte Black | 1 | Heat absorption |
-| 12 | Wires | ![Wires](your-image-link) | Copper | As req. | Electrical connection |
-| 13 | Container (Solar Dryer Box) | ![Box](your-image-link) | Wooden Box | 1 | Drying chamber |
- 
+
 ## 6.2 3D Modeling
 
 
