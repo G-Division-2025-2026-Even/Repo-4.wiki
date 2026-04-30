@@ -1,12 +1,16 @@
 ## 6.1 2D Sketches of all parts 
+<img width="1334" height="1179" alt="image" src="https://github.com/user-attachments/assets/0e2515cf-7aba-4dec-9cbe-72be265eb9d3" />
 
 ## 6.2 3D Modeling
+<img width="1600" height="900" alt="WhatsApp Image 2026-05-01 at 12 54 00 AM" src="https://github.com/user-attachments/assets/40564a90-ae91-4bdd-9fc0-6e0303a54c81" />
 
 
 
 ## 6.3 Circuit Diagram 
+<img width="1536" height="1024" alt="WhatsApp Image 2026-04-25 at 9 38 33 AM" src="https://github.com/user-attachments/assets/0393bf1d-0726-41c5-9213-d34c27a1d73a" />
 
 ## 6.4 Flow chart 
+<img width="1024" height="1536" alt="WhatsApp Image 2026-04-24 at 6 07 10 PM" src="https://github.com/user-attachments/assets/4ed05101-ae03-4d87-9398-84989b796652" />
 
 ## 6.5 Bill of Materials
 
